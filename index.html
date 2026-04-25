@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Food Ordering System - Order delicious food from our restaurant with easy online ordering.">
+    <title>Food Ordering System | Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <div class="chef-mascot" id="chef-mascot">
+                <div class="chef-circle">
+                    <img src="6c3056665f8945b573189c004e90e2728a92eb63.png" alt="Chef Mascot" id="chef-img">
+                </div>
+                <h2 class="restaurant-name">Your Restaurant Menu</h2>
+                <p class="restaurant-slogan">Your Slogan</p>
+            </div>
+
+            <div class="sidebar-section">
+                <h4 class="section-title">Quick Links</h4>
+                <ol class="sidebar-list">
+                    <li><a href="#" id="nav-home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#" id="nav-orders" class="nav-link" data-page="home">Your Orders</a></li>
+                    <li><a href="#" id="nav-wallet" class="nav-link" data-page="home">Wallet</a></li>
+                    <li><a href="#" id="nav-profile" class="nav-link" data-page="home">Profile</a></li>
+                    <li><a href="#" id="nav-logout" class="nav-link" data-page="home">Logout</a></li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <h4 class="section-title">More About Us</h4>
+            <ol class="sidebar-list">
+                <li><a href="#">Our blog</a></li>
+                <li><a href="#">Upcoming Dishes</a></li>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Social Media Links</a></li>
+            </ol>
+        </div>
+    </aside>
+
+    <main class="main-content" id="main-content">
+        <!-- Header -->
+        <header class="header" id="header">
+            <div class="search-bar" id="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Search Food Item" autocomplete="off">
+            </div>
+            <div class="header-actions">
+                <button class="btn btn-signup" id="btn-signup">Signup</button>
+                <button class="btn btn-login" id="btn-login">Login</button>
+                <div class="header-chef-icon">
+                    <img src="6c3056665f8945b573189c004e90e2728a92eb63.png" alt="Chef">
+                </div>
+            </div>
+        </header>
+
+        <section class="page page-home active" id="page-home">
+        
+            <div class="hero-banner" id="hero-banner" style="cursor: pointer;">
+                <img src="bfaad74b76ba1256d10f8af33fd5e08b7574087c.png" alt="Delicious Food Menu - Weekend Special" class="hero-banner-img">
+                <button class="btn btn-order-now" id="btn-order-now">ORDER NOW</button>
+            </div>
+
+            <div class="menu-label">
+                <h3>Menu:</h3>
+            </div>
+            <div class="food-grid" id="food-grid-home">
+  
+            </div>
+        </section>
+
+        <section class="page page-menu" id="page-menu">
+            <div class="menu-header-title">
+                <h2>Menu</h2>
+            </div>
+            <div class="food-grid food-grid-full" id="food-grid-menu">
+          
+            </div>
+        </section>
+
+        <div class="order-overlay" id="order-overlay">
+            <div class="order-modal" id="order-modal">
+                <div class="order-progress">
+                    <div class="progress-step completed" id="step-order">
+                        <div class="step-icon"><i class="fas fa-clipboard-list"></i></div>
+                        <p>Order Placed</p>
+                    </div>
+                    <div class="progress-line" id="line-1"></div>
+                    <div class="progress-step" id="step-prep">
+                        <div class="step-icon"><i class="fas fa-fire"></i></div>
+                        <p>Preparing</p>
+                    </div>
+                    <div class="progress-line" id="line-2"></div>
+                    <div class="progress-step" id="step-pay">
+                        <div class="step-icon"><i class="fas fa-credit-card"></i></div>
+                        <p>Payment</p>
+                    </div>
+                    <div class="progress-line" id="line-3"></div>
+                    <div class="progress-step" id="step-done">
+                        <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+                        <p>Completed</p>
+                    </div>
+                </div>
+                <div class="order-details" id="order-details">
+                    <div class="spinner" id="spinner"></div>
+                    <p class="order-status-text" id="order-status-text">Taking your order...</p>
+                </div>
+                <div class="ordered-items" id="ordered-items">
+                  
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
